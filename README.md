@@ -67,3 +67,26 @@ I focus on solving high-stakes production problems—such as preventing duplicat
 │ • Shopping Copilot, Visual Search & UI  │   │ • Margin-Guarded Pricing (85% Floor)    │
 │ • Chrome MV3, Plasmo & MutationObserver │   │ • Idempotent Checkout & Redis Locks     │
 └─────────────────────────────────────────┘   └─────────────────────────────────────────┘
+
+
+Key Engineering Highlights:
+🤖 Agentic AI & Multimodal Commerce: Built tool-calling shopping assistants with Zod-validated actions, deterministic intent fallbacks when external LLM keys are absent, multimodal visual search, and side-by-side AI spec comparison.
+
+🛡️ Transaction & Margin Guardrails: Engineered idempotent checkout flows with Redis distributed locks (idem:<user>:<url>:<key>), atomic Prisma stock reservations (stock: { gte: quantity }), and margin-guarded pricing (MIN_MARGIN_FLOOR_PERCENT = 0.85).
+
+🧩 Browser Extension Engineering: Architected Chrome Manifest V3 extensions with Plasmo, handling SPA route transitions (yt-navigate-finish), debounced MutationObserver pipelines, and Web Crypto API (AES-GCM) workflows.
+
+🔄 Disciplined Human-in-the-Loop AI Workflow: Use AI coding tools (Cursor, Claude Code, VS Code AI) with clear architecture boundaries, strict schemas, and manual build/test verification rather than blind copy-paste.
+
+🛠️ Comprehensive Technical Arsenal
+🏛️ How I Solve Problems & Use AI (2027–2028 Workflow)
+Plaintext
+┌─────────────────────────────┐      ┌─────────────────────────────┐      ┌─────────────────────────────┐
+│  1. Edge-Cases & Guardrails │ ───> │ 2. Schema-Guided AI Build   │ ───> │  3. Manual Test & Ship      │
+│  Idempotency, Locks & Floors│      │  Strict Types + Fallbacks   │      │  Builds, Edge Cases & Audit │
+└─────────────────────────────┘      └─────────────────────────────┘      └─────────────────────────────┘
+Design for Failure Modes First: Before writing code, I map edge cases—duplicate checkouts, concurrent stock contention, unconfigured API keys, and below-margin discounts—and enforce invariants on the server.
+
+Use AI with Architectural Control: I pair AI coding agents with explicit context, Zod/TypeScript contracts, and deterministic fallbacks so development moves fast without sacrificing predictability.
+
+Verify Manually Before Shipping: Every build, type-check, and critical workflow is verified manually so the system stays dependable under real-world usage.
