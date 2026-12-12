@@ -1,10 +1,10 @@
 <div align="center">
   <!-- Dynamic Neon Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:030712,12:0b1329,30:1e1b4b,55:0f172a,75:0284c7,100:38bdf8&height=340&section=header&text=Md.%20Asif%20Rayhan%20Joy&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Web%20Developer%20%7C%20AI-Native%20Commerce%20%7C%20Browser%20Extension%20Architect&descSize=18&descAlignY=58&descAlign=50" width="100%" alt="Header Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:030712,12:0b1329,30:1e1b4b,55:0f172a,75:0284c7,100:38bdf8&height=340&section=header&text=Md.%20Asif%20Rayhan%20Joy&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Web%20Developer%20%7C%20AI-Native%20Systems%20%26%20Chrome%20MV3%20Architect&descSize=18&descAlignY=58&descAlign=50" width="100%" alt="Header Banner"/>
 
   <!-- Live Multi-Line High-Tech Typing Animation -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=980&lines=Full-Stack+Web+Developer+%7C+Next.js%2C+React%2C+TypeScript+%26+Node.js;Agentic+AI+Shopping+Copilot%2C+Visual+Search+%26+Spec+Comparator;Idempotent+Checkout%2C+Redis+Locks+%26+Margin-Guarded+Pricing;Chrome+Manifest+V3+%26+Plasmo+Browser+Systems+Engineer;Human-in-the-Loop+AI+Workflows+with+Strict+Schemas+%26+Testing" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=980&lines=Full-Stack+Web+Developer+%7C+3%2B+Years+Production+Engineering;Next.js+15%2F16%2C+React+19%2C+TypeScript%2C+Node.js%2C+NestJS+%26+Go;Agentic+AI+Shopping+Copilot%2C+Visual+Search+%26+Spec+Comparator;Idempotent+Checkout%2C+Redis+Locks+%26+Margin-Guarded+Pricing;Chrome+Manifest+V3+%26+Plasmo+Browser+Systems+Engineer;AI+as+Exoskeleton%2C+Not+Autopilot+%E2%80%94+Spec+%E2%86%92+Contract+%E2%86%92+Test+%E2%86%92+Ship" alt="Typing SVG" />
   </a>
 
   <br/><br/>
@@ -37,56 +37,61 @@
   &nbsp;
   <img src="https://img.shields.io/badge/Experience-3%2B_Years_Production-blueviolet?style=flat-square&logo=codeforces" alt="Experience"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/Focus-Agentic_AI_%26_Reliable_Systems-0284c7?style=flat-square&logo=superuser" alt="Focus"/>
+  <img src="https://img.shields.io/badge/Status-Open_to_Global_Remote_%26_Dhaka-10b981?style=flat-square&logo=target&logoColor=white" alt="Status"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/Location-Dhaka_%2F_Global_Remote-10b981?style=flat-square&logo=target&logoColor=white" alt="Location"/>
+  <img src="https://img.shields.io/badge/Engineering_Standard-2027--2028_AI--Native-0284c7?style=flat-square&logo=typescript" alt="Standard"/>
 </div>
 
 <br/>
 
 ---
 
-### 👨‍💻 Executive Engineering Profile
+### 📊 Proof of Work & Executive Snapshot
 
-I am **Md. Asif Rayhan Joy**, a **Full-Stack Web Developer** based in **Dhaka, Bangladesh**, building resilient web applications, AI-integrated commerce systems, and Chrome Manifest V3 browser extensions.
+<table>
+  <thead>
+    <tr>
+      <th width="16.6%" align="center">4+</th>
+      <th width="16.6%" align="center">15+</th>
+      <th width="16.6%" align="center">100%</th>
+      <th width="16.6%" align="center">2</th>
+      <th width="16.6%" align="center">3</th>
+      <th width="16.6%" align="center">3+ Yrs</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" valign="top"><b>Production Platforms Live</b><br/><sub>DigiVibe, YouTube Cleaner, AI Assistant, Bytespace</sub></td>
+      <td align="center" valign="top"><b>Full-Stack Modules Shipped</b><br/><sub>REST APIs, WebSocket feeds, DB schemas, auth systems</sub></td>
+      <td align="center" valign="top"><b>AI-Native Workflows</b><br/><sub>Cursor + Claude Code driven development loop</sub></td>
+      <td align="center" valign="top"><b>Browser Extensions (MV3)</b><br/><sub>Plasmo framework, zero-latency DOM mutation handling</sub></td>
+      <td align="center" valign="top"><b>Commerce & SaaS Engines</b><br/><sub>Multi-portal RBAC, JWT rotation, hybrid SQL + NoSQL</sub></td>
+      <td align="center" valign="top"><b>Production Experience</b><br/><sub>Sprint delivery, code reviews & architecture ownership</sub></td>
+    </tr>
+  </tbody>
+</table>
 
-I focus on solving high-stakes production problems—such as preventing duplicate orders under slow networks, stopping stock overselling during concurrent traffic, protecting profit margins programmatically, and pairing AI capabilities with strict type safety and deterministic fallbacks.
+---
+
+### 👨‍💻 Executive Engineering Profile & System Architecture
+
+I am **Md. Asif Rayhan Joy**, a **Full-Stack Web Developer** based in **Dhaka, Bangladesh**, with **3+ years of professional experience** architecting and shipping scalable web applications, AI-native commerce engines, and high-performance Chrome Manifest V3 browser extensions.
+
+Great engineering isn't judged by basic CRUD—it is judged by how a system behaves when real-world edge cases hit: duplicate payment clicks over slow connections, concurrent flash-sale traffic, unconfigured AI APIs, or complex client-side DOM mutations. I design systems with **strict end-to-end type safety, deterministic fallbacks, and server-enforced business guardrails**.
 
 ```text
-                ┌──────────────────────────────────────────────────────┐
-                │         2027–2028 FULL-STACK & AI ARCHITECTURE       │
-                └──────────────────────────────────────────────────────┘
-                                           │
-     ┌─────────────────────────────────────┴─────────────────────────────────────┐
-     ▼                                                                           ▼
-┌─────────────────────────────────────────┐   ┌─────────────────────────────────────────┐
-│    FRONTEND, COPILOT & BROWSER SYSTEMS  │   │     BACKEND, AI & RELIABILITY ENGINE    │
-├─────────────────────────────────────────┤   ├─────────────────────────────────────────┤
-│ • Next.js (App & Pages Router), React   │   │ • Agentic AI Tools (Zod-Validated)      │
-│ • TypeScript, Tailwind CSS, shadcn/ui  │   │ • 384-Dim Hybrid Vector & Visual Search │
-│ • Shopping Copilot, Visual Search & UI  │   │ • Margin-Guarded Pricing (85% Floor)    │
-│ • Chrome MV3, Plasmo & MutationObserver │   │ • Idempotent Checkout & Redis Locks     │
-└─────────────────────────────────────────┘   └─────────────────────────────────────────┘
-
-
-Key Engineering Highlights:
-🤖 Agentic AI & Multimodal Commerce: Built tool-calling shopping assistants with Zod-validated actions, deterministic intent fallbacks when external LLM keys are absent, multimodal visual search, and side-by-side AI spec comparison.
-
-🛡️ Transaction & Margin Guardrails: Engineered idempotent checkout flows with Redis distributed locks (idem:<user>:<url>:<key>), atomic Prisma stock reservations (stock: { gte: quantity }), and margin-guarded pricing (MIN_MARGIN_FLOOR_PERCENT = 0.85).
-
-🧩 Browser Extension Engineering: Architected Chrome Manifest V3 extensions with Plasmo, handling SPA route transitions (yt-navigate-finish), debounced MutationObserver pipelines, and Web Crypto API (AES-GCM) workflows.
-
-🔄 Disciplined Human-in-the-Loop AI Workflow: Use AI coding tools (Cursor, Claude Code, VS Code AI) with clear architecture boundaries, strict schemas, and manual build/test verification rather than blind copy-paste.
-
-🛠️ Comprehensive Technical Arsenal
-🏛️ How I Solve Problems & Use AI (2027–2028 Workflow)
-Plaintext
-┌─────────────────────────────┐      ┌─────────────────────────────┐      ┌─────────────────────────────┐
-│  1. Edge-Cases & Guardrails │ ───> │ 2. Schema-Guided AI Build   │ ───> │  3. Manual Test & Ship      │
-│  Idempotency, Locks & Floors│      │  Strict Types + Fallbacks   │      │  Builds, Edge Cases & Audit │
-└─────────────────────────────┘      └─────────────────────────────┘      └─────────────────────────────┘
-Design for Failure Modes First: Before writing code, I map edge cases—duplicate checkouts, concurrent stock contention, unconfigured API keys, and below-margin discounts—and enforce invariants on the server.
-
-Use AI with Architectural Control: I pair AI coding agents with explicit context, Zod/TypeScript contracts, and deterministic fallbacks so development moves fast without sacrificing predictability.
-
-Verify Manually Before Shipping: Every build, type-check, and critical workflow is verified manually so the system stays dependable under real-world usage.
+                ┌──────────────────────────────────────────────────────────────┐
+                │          2027–2028 FULL-STACK & AI SYSTEM ARCHITECTURE       │
+                └──────────────────────────────────────────────────────────────┘
+                                               │
+        ┌──────────────────────────────────────┴──────────────────────────────────────┐
+        ▼                                                                             ▼
+┌───────────────────────────────────────────────┐   ┌───────────────────────────────────────────────┐
+│     CLIENT, COPILOT & BROWSER EXTENSIONS      │   │     BACKEND, AI ENGINE & RELIABILITY LAYER    │
+├───────────────────────────────────────────────┤   ├───────────────────────────────────────────────┤
+│ • Next.js 15/16 (App & Pages Router), React 19│   │ • Node.js, Express, NestJS, Python & Go       │
+│ • TypeScript (Strict), Tailwind, shadcn/ui    │   │ • Agentic AI Tools (7 Zod-Validated Actions)  │
+│ • TanStack Query, Zustand, WebSockets         │   │ • 384-Dim Hybrid Vector & Visual Search       │
+│ • Shopping Copilot, Visual Search & Compare UI│   │ • Margin-Guarded Pricing (85% Profit Floor)   │
+│ • Chrome Manifest V3, Plasmo, MutationObserver│   │ • Idempotent Checkout, Redis Locks & Prisma   │
+└───────────────────────────────────────────────┘   └───────────────────────────────────────────────┘
