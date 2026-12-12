@@ -1,3 +1,5 @@
+<div align="center">
+  <!-- Dynamic Neon Header Banner -->
 
   <!-- Live Multi-Line High-Tech Typing Animation -->
   <a href="https://git.io/typing-svg">
