@@ -1,6 +1,3 @@
-<div align="center">
-  <!-- Dynamic Neon Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:030712,12:0b1329,30:1e1b4b,55:0f172a,75:0284c7,100:38bdf8&height=340&section=header&text=Md.%20Asif%20Rayhan%20Joy&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Web%20Developer%20%7C%20AI-Native%20Systems%20%26%20Chrome%20MV3%20Architect&descSize=18&descAlignY=58&descAlign=50" width="100%" alt="Header Banner"/>
 
   <!-- Live Multi-Line High-Tech Typing Animation -->
   <a href="https://git.io/typing-svg">
